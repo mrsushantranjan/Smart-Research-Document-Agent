@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+env/
+venv/
+aiagent/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+
+# Outputs
+output.pdf
+*.sqlite3
+*.db
